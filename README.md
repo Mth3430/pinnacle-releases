@@ -2,7 +2,16 @@
 
 FPS / RTS multijoueur en équipes : construisez votre base avec des points de construction, achetez des armes à l'armurerie et détruisez le réacteur ennemi.
 
-**Version actuelle : 0.0.42 pre-alpha** (version de test, graphismes provisoires, bugs probables).
+**Version actuelle : 0.0.45 pre-alpha** (version de test, graphismes provisoires, bugs probables).
+
+## Nouveautés de la 0.0.45
+- **Armurerie** : clic gauche pour acheter, clic droit pour revendre au prix d'achat, menu rangé par catégories.
+- **Construction** : menu par catégories, impossible de construire dans un mur, sur un toit ou dans un endroit trop petit, sacs de sable constructibles partout.
+- **Rééquilibrage** : tourelles -25 % de PV, à la mort on récupère 25 % de la valeur de son équipement.
+- **Vote de carte** : tirage au sort animé en cas d'égalité.
+- Correction du gel au premier tir de blaster.
+
+Le détail de chaque version est dans les [Releases](../../releases).
 
 ## Cartes
 - **Jupiter** : station minière creusée dans un astéroïde, symétrique.
