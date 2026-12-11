@@ -1,17 +1,19 @@
-# Project Pinnacle
+# Momentum
 
-FPS / RTS multijoueur en équipes : construisez votre base avec des points de construction, achetez des armes à l'armurerie et détruisez le réacteur ennemi.
+*(anciennement Project Pinnacle)*
 
-**Version actuelle : 0.0.5 pre-alpha** (version de test, graphismes provisoires, bugs probables).
+FPS / RTS multijoueur en équipes : construisez votre base avec des points de construction, achetez des armes à l'armurerie et détruisez le réacteur ennemi. Le tout avec un mouvement rapide à la Source : bunny hop, air-strafe, crouch-jump.
 
-## Nouveautés de la 0.0.5
-- **Armures** : classique (protège de tout), laser (contre les lasers) ou balistique (contre les balles, explosions et le feu). Une seule à la fois, avec un gilet visible sur le soldat.
-- **Nouvelles armes** : mitrailleuse légère, fusil d'assaut laser, lance-incendiaire (la grenade rebondit une fois puis laisse une zone de feu) et claymore à poser au sol.
-- **Nouvelles constructions** : mine laser, amplificateur de tourelle (tir plus rapide), convertisseur balistique (tourelle à balles) et échelle. Une bulle transparente montre la portée pendant la pose.
-- **Rééquilibrage** de toutes les armes, des tourelles et de l'économie (400 crédits au départ).
-- **Multijoueur** : hébergement par Steam uniquement (aucun port à ouvrir), parties publiques et parties d'amis de nouveau visibles.
-- **Victoire** : une équipe perd quand tous ses joueurs sont morts et qu'aucun ne peut réapparaître.
-- Corrections : escaliers du Labo Wawel, Échap et vote en étant mort, salles détruites plus sombres, healing pad.
+**Version actuelle : 0.0.6 pre-alpha** (version de test, graphismes provisoires, bugs probables).
+
+**Discord : https://discord.gg/yudrRU8RS** (annonces, parties, retours et bugs)
+
+## Nouveautés de la 0.0.6
+- **Le jeu s'appelle maintenant Momentum.** Vos réglages sont repris automatiquement.
+- **Outils d'administration pour l'hôte** (Échap > Administration) : rendre muet, expulser, bannir, changer de carte, lancer un vote d'expulsion ou de carte (F1 oui / F2 non).
+- **Changement de langue corrigé** : les menus et les écrans de chargement suivent bien la langue choisie.
+- Au premier changement de langue, les touches de déplacement passent en ZQSD (français) ou WASD (anglais).
+- Bouton « Rejoindre le Discord » au menu principal.
 
 Le détail de chaque version est dans les [Releases](../../releases).
 
@@ -22,9 +24,54 @@ Le détail de chaque version est dans les [Releases](../../releases).
 La carte se choisit à l'hébergement, puis les joueurs votent pour la suivante en fin de manche.
 
 ## Télécharger
-Allez dans [Releases](../../releases/latest), téléchargez `ProjectPinnacle_windows.zip`, décompressez-le et lancez `ProjectPinnacle.exe` (Windows 64 bits).
+Allez dans [Releases](../../releases/latest), téléchargez `ProjectPinnacle_windows.zip`, décompressez-le et lancez `ProjectPinnacle.exe` (Windows 64 bits). Les fichiers gardent l'ancien nom pour que la mise à jour automatique continue de fonctionner.
 Steam doit être lancé : les parties passent par Steam. Le fichier `LISEZMOI.txt` inclus explique comment héberger ou rejoindre une partie.
 
 Tous les joueurs d'une même partie doivent avoir la même version.
 
+## À propos de l'IA
+Pour l'instant, je développe Momentum seul avec l'aide de Claude, une IA, surtout pour écrire le code. Les graphismes actuels sont provisoires : des formes simples générées par le code, en attendant les vrais modèles.
+
+À terme, il n'y aura plus rien de visible dans le jeu qui soit fait par IA : seul le code restera assisté. Je suis contre le fait de prendre le travail des artistes, donc les modèles, les textures et l'identité visuelle finale seront faits par des humains.
+
 Ce dépôt ne contient que les versions téléchargeables, pas le code source.
+
+---
+
+# Momentum (English)
+
+*(formerly Project Pinnacle)*
+
+Team-based multiplayer FPS / RTS: build your base with build points, buy weapons at the armory and destroy the enemy reactor. All with fast Source-style movement: bunny hopping, air-strafing, crouch-jumping.
+
+**Current version: 0.0.6 pre-alpha** (test build, placeholder graphics, expect bugs).
+
+**Discord: https://discord.gg/yudrRU8RS** (news, games, feedback and bug reports)
+
+## What's new in 0.0.6
+- **The game is now called Momentum.** Your settings carry over automatically.
+- **Admin tools for the host** (Esc > Administration): mute, kick, ban, change the map, start a kick or map vote (F1 yes / F2 no).
+- **Language switching fixed**: menus and loading screens now follow the chosen language.
+- The first time you change the language, movement keys switch to ZQSD (French) or WASD (English).
+- "Join the Discord" button in the main menu.
+
+Details for each version are in the [Releases](../../releases).
+
+## Maps
+- **Jupiter**: a mining station dug into an asteroid, symmetrical.
+- **Wawel Lab**: a white science lab with round rooms on a white-sand moon. Asymmetrical and three times bigger, with crawl ducts, destroyed rooms and an outdoor path under a space battle.
+
+The host picks the map, then players vote for the next one at the end of each round.
+
+## Download
+Go to [Releases](../../releases/latest), download `ProjectPinnacle_windows.zip`, unzip it and run `ProjectPinnacle.exe` (64-bit Windows). The files keep the old name so that auto-update keeps working.
+Steam must be running: games go through Steam. The included `LISEZMOI.txt` explains how to host or join a game.
+
+Everyone in a game must have the same version.
+
+## About AI
+For now, I'm developing Momentum on my own with help from Claude, an AI, mostly for writing code. The current graphics are placeholders: simple shapes generated by code, until real models are made.
+
+In the long run, nothing you see in the game will be made by AI: only the code will stay AI-assisted. I'm against taking work away from artists, so the final models, textures and visual identity will be made by people.
+
+This repository only contains downloadable builds, not the source code.
