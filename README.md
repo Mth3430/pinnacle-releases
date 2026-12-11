@@ -4,22 +4,22 @@
 
 FPS / RTS multijoueur en équipes : construisez votre base avec des points de construction, achetez des armes à l'armurerie et détruisez le réacteur ennemi. Le tout avec un mouvement rapide à la Source : bunny hop, air-strafe, crouch-jump.
 
-**Version actuelle : 0.0.6 pre-alpha** (version de test, graphismes provisoires, bugs probables).
+**Version actuelle : 0.0.7 pre-alpha, Gambler Update** (version de test, graphismes provisoires, bugs probables).
 
 **Discord : https://discord.gg/yudrRU8RS** (annonces, parties, retours et bugs)
 
-## Nouveautés de la 0.0.6
-- **Le jeu s'appelle maintenant Momentum.** Vos réglages sont repris automatiquement.
-- **Outils d'administration pour l'hôte** (Échap > Administration) : rendre muet, expulser, bannir, changer de carte, lancer un vote d'expulsion ou de carte (F1 oui / F2 non).
-- **Changement de langue corrigé** : les menus et les écrans de chargement suivent bien la langue choisie.
-- Au premier changement de langue, les touches de déplacement passent en ZQSD (français) ou WASD (anglais).
-- Bouton « Rejoindre le Discord » au menu principal.
+## Nouveautés de la 0.0.7 : Gambler Update
+- **Caisse mystère** : 650 crédits pour tenter sa chance. Fusil de précision, grenades à fragmentation, fusil à pompe laser, tronçonneuse laser, méga-armure, radar, minigun… ou rien du tout. Elle change d'emplacement à chaque manche.
+- **Nouvelle carte MTP 2132** : une mégapole sous le smog, avec des bases dans des dépôts de tram, des rues, des ruelles et des immeubles reliés par des passerelles.
+- **Choix du point de spawn** en rejoignant une équipe.
+- On monte les trottoirs et les marches en biais sans rester bloqué.
 
 Le détail de chaque version est dans les [Releases](../../releases).
 
 ## Cartes
 - **Jupiter** : station minière creusée dans un astéroïde, symétrique.
 - **Labo Wawel** : labo scientifique blanc aux salles rondes sur une lune de sable blanc. La carte est asymétrique et 3 fois plus grande, avec des conduits à passer accroupi, des salles détruites et un passage extérieur sous une bataille spatiale.
+- **MTP 2132** : mégapole de jour sous un plafond de smog, symétrique. Les bases sont des dépôts de tram, reliés par une avenue, des rues et des ruelles ; on se bat aussi dans les immeubles et sur les passerelles.
 
 La carte se choisit à l'hébergement, puis les joueurs votent pour la suivante en fin de manche.
 
@@ -44,22 +44,22 @@ Ce dépôt ne contient que les versions téléchargeables, pas le code source.
 
 Team-based multiplayer FPS / RTS: build your base with build points, buy weapons at the armory and destroy the enemy reactor. All with fast Source-style movement: bunny hopping, air-strafing, crouch-jumping.
 
-**Current version: 0.0.6 pre-alpha** (test build, placeholder graphics, expect bugs).
+**Current version: 0.0.7 pre-alpha, Gambler Update** (test build, placeholder graphics, expect bugs).
 
 **Discord: https://discord.gg/yudrRU8RS** (news, games, feedback and bug reports)
 
-## What's new in 0.0.6
-- **The game is now called Momentum.** Your settings carry over automatically.
-- **Admin tools for the host** (Esc > Administration): mute, kick, ban, change the map, start a kick or map vote (F1 yes / F2 no).
-- **Language switching fixed**: menus and loading screens now follow the chosen language.
-- The first time you change the language, movement keys switch to ZQSD (French) or WASD (English).
-- "Join the Discord" button in the main menu.
+## What's new in 0.0.7: Gambler Update
+- **Mystery box**: 650 credits to try your luck. Sniper rifle, frag grenades, laser shotgun, laser chainsaw, mega armor, radar, minigun… or nothing at all. It moves to a new spot every round.
+- **New map MTP 2132**: a megacity under the smog, with bases in tram depots, streets, alleys and buildings linked by skybridges.
+- **Spawn point choice** when joining a team.
+- You climb curbs and steps at an angle without getting stuck.
 
 Details for each version are in the [Releases](../../releases).
 
 ## Maps
 - **Jupiter**: a mining station dug into an asteroid, symmetrical.
 - **Wawel Lab**: a white science lab with round rooms on a white-sand moon. Asymmetrical and three times bigger, with crawl ducts, destroyed rooms and an outdoor path under a space battle.
+- **MTP 2132**: a megacity in daylight under a ceiling of smog, symmetrical. The bases are tram depots linked by an avenue, streets and alleys; fights also happen inside buildings and on skybridges.
 
 The host picks the map, then players vote for the next one at the end of each round.
 
